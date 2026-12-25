@@ -28,15 +28,11 @@
 <!-- 2. About Me -->
 ## About Me
 
-Hello! I'm **Suvetha S**, a **2nd-year B.Tech Artificial Intelligence and Data Science** student at **Sri Eshwar College of Engineering** (`CGPA: 8.7`). I focus on building practical **AI/ML** solutions with **Python** and **Flask**, alongside full-stack web applications using the **MERN stack**, while actively strengthening problem-solving skills across competitive programming platforms.
+I'm **Suvetha S**, an aspiring Software Engineer driven by curiosity, creativity, and a passion for building technology.
 
-| Profile | Details |
-| :--- | :--- |
-| **Name** | Suvetha S |
-| **Degree** | B.Tech – Artificial Intelligence and Data Science |
-| **Institution** | Sri Eshwar College of Engineering |
-| **Academic Year** | 2nd Year (CGPA: 8.7) |
-| **Focus Areas** | AI/ML, Full-Stack Web Development (MERN), Competitive Programming |
+With an interest in **AI, Machine Learning, and Full-Stack Development**, I enjoy turning ideas into functional applications and exploring how technology can solve real-world challenges.
+
+I believe every project is an opportunity to learn something new, improve my skills, and create something meaningful. I'm focused on growing as a developer through hands-on experience, continuous learning, and problem-solving.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,25:404040,50:d4d4d4,75:404040,100:0d0d0d&height=2&section=header" width="100%" alt="Monochrome silver section divider" />
 
@@ -201,47 +197,7 @@ Hello! I'm **Suvetha S**, a **2nd-year B.Tech Artificial Intelligence and Data S
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,25:404040,50:d4d4d4,75:404040,100:0d0d0d&height=2&section=header" width="100%" alt="Monochrome silver section divider" />
 
-<!-- 8. Certifications -->
-## Certifications
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,50:d4d4d4,100:171717&height=2&section=header" width="100%" alt="Card accent bar" />
-      <h3>Joy of Computing Using Python</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Issuer-NPTEL-404040?style=flat-square&labelColor=171717" alt="Issuer: NPTEL" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,50:d4d4d4,100:171717&height=2&section=header" width="100%" alt="Card accent bar" />
-      <h3>Completion of C Training</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Issuer-IIT-404040?style=flat-square&labelColor=171717" alt="Issuer: IIT" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,50:d4d4d4,100:171717&height=2&section=header" width="100%" alt="Card accent bar" />
-      <h3>Completion of C Programming</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Issuer-Infosys-404040?style=flat-square&labelColor=171717" alt="Issuer: Infosys" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,50:d4d4d4,100:171717&height=2&section=header" width="100%" alt="Card accent bar" />
-      <h3>Digital Circuit and Logic Design</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Issuer-Udemy-404040?style=flat-square&labelColor=171717" alt="Issuer: Udemy" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,25:404040,50:d4d4d4,75:404040,100:0d0d0d&height=2&section=header" width="100%" alt="Monochrome silver section divider" />
-
-<!-- 9. Coding Profiles -->
+<!-- 8. Coding Profiles -->
 ## Coding Profiles
 
 <table width="100%">
@@ -303,7 +259,7 @@ Hello! I'm **Suvetha S**, a **2nd-year B.Tech Artificial Intelligence and Data S
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,25:404040,50:d4d4d4,75:404040,100:0d0d0d&height=2&section=header" width="100%" alt="Monochrome silver section divider" />
 
-<!-- 10. GitHub Analytics -->
+<!-- 9. GitHub Analytics -->
 ## GitHub Analytics
 
 <div align="center">
@@ -319,6 +275,26 @@ Hello! I'm **Suvetha S**, a **2nd-year B.Tech Artificial Intelligence and Data S
     <img src="https://ghchart.rshah.org/737373/suvethaselvakumar" width="100%" alt="GitHub contribution activity graph for suvethaselvakumar" />
   </p>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,25:404040,50:d4d4d4,75:404040,100:0d0d0d&height=2&section=header" width="100%" alt="Monochrome silver section divider" />
+
+<!-- 10. Current Focus -->
+## Current Focus
+
+<table width="100%">
+  <tr>
+    <td width="100%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,50:d4d4d4,100:171717&height=2&section=header" width="100%" alt="Card accent bar" />
+      <h3>Active Areas of Growth</h3>
+      <ul>
+        <li>Building practical AI/ML applications using Python.</li>
+        <li>Developing full-stack applications using the MERN stack.</li>
+        <li>Strengthening Data Structures and Algorithms and problem-solving skills.</li>
+        <li>Exploring software engineering practices and real-world project development.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,25:404040,50:d4d4d4,75:404040,100:0d0d0d&height=2&section=header" width="100%" alt="Monochrome silver section divider" />
 
@@ -340,9 +316,14 @@ Hello! I'm **Suvetha S**, a **2nd-year B.Tech Artificial Intelligence and Data S
   </p>
 </div>
 
-<!-- 12. Animated Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:404040,45:171717,100:0d0d0d&height=110&section=footer" width="100%" alt="Monochrome black and charcoal animated footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,25:404040,50:d4d4d4,75:404040,100:0d0d0d&height=2&section=header" width="100%" alt="Monochrome silver section divider" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/CGPA-8.7-202020?style=flat-square&labelColor=171717" alt="CGPA 8.7" />
-</p>
+<!-- 12. Quote & Animated Footer -->
+<div align="center">
+  <br />
+  <p align="center">
+    <strong><em>&ldquo;Great software is built with curiosity, consistency, and the courage to solve real-world problems.&rdquo;</em></strong>
+  </p>
+  <br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:404040,45:171717,100:0d0d0d&height=110&section=footer" width="100%" alt="Monochrome black and charcoal animated footer wave" />
+</div>
