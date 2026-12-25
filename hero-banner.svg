@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="220" viewBox="0 0 854 220">
+  <title>Suvetha S — B.Tech AI &amp; Data Science · Sri Eshwar College of Engineering</title>
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d0d0d" />
+      <stop offset="55%" stop-color="#171717" />
+      <stop offset="100%" stop-color="#404040" />
+    </linearGradient>
+
+    <linearGradient id="waveGradSecondary" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#171717" />
+      <stop offset="50%" stop-color="#202020" />
+      <stop offset="100%" stop-color="#404040" />
+    </linearGradient>
+
+    <linearGradient id="silverLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#171717" stop-opacity="0" />
+      <stop offset="50%" stop-color="#d4d4d4" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#171717" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Secondary animated monochrome wave -->
+  <path
+    d="M0,0 L854,0 L854,174 Q640,218 427,178 Q214,138 0,184 Z"
+    fill="url(#waveGradSecondary)"
+    opacity="0.45">
+    <animate
+      attributeName="d"
+      dur="16s"
+      repeatCount="indefinite"
+      values="M0,0 L854,0 L854,174 Q640,218 427,178 Q214,138 0,184 Z; M0,0 L854,0 L854,188 Q640,142 427,182 Q214,220 0,170 Z; M0,0 L854,0 L854,174 Q640,218 427,178 Q214,138 0,184 Z" />
+  </path>
+
+  <!-- Primary animated monochrome wave -->
+  <path
+    d="M0,0 L854,0 L854,166 Q630,198 427,168 Q224,138 0,174 Z"
+    fill="url(#waveGrad)">
+    <animate
+      attributeName="d"
+      dur="20s"
+      repeatCount="indefinite"
+      values="M0,0 L854,0 L854,166 Q630,198 427,168 Q224,138 0,174 Z; M0,0 L854,0 L854,176 Q630,144 427,176 Q224,208 0,164 Z; M0,0 L854,0 L854,166 Q630,198 427,168 Q224,138 0,174 Z" />
+  </path>
+
+  <!-- Hero Title -->
+  <g>
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      from="0 10"
+      to="0 0"
+      dur="0.8s"
+      begin="0s"
+      fill="freeze" />
+    <text
+      x="427"
+      y="88"
+      text-anchor="middle"
+      fill="#ffffff"
+      font-family="Segoe UI, Helvetica, Arial, sans-serif"
+      font-size="54"
+      font-weight="700"
+      letter-spacing="0.5">
+      Suvetha S
+    </text>
+  </g>
+
+  <!-- Silver accent hairline -->
+  <rect x="297" y="106" width="260" height="2" rx="1" fill="url(#silverLine)" opacity="0.85">
+    <animate
+      attributeName="opacity"
+      values="0.55; 1; 0.55"
+      dur="5s"
+      repeatCount="indefinite" />
+  </rect>
+
+  <!-- Subtitle -->
+  <g>
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      from="0 8"
+      to="0 0"
+      dur="0.9s"
+      begin="0s"
+      fill="freeze" />
+    <text
+      x="427"
+      y="136"
+      text-anchor="middle"
+      fill="#d4d4d4"
+      font-family="Segoe UI, Helvetica, Arial, sans-serif"
+      font-size="17"
+      font-weight="500"
+      letter-spacing="0.3">
+      B.Tech AI &amp; Data Science &#183; Sri Eshwar College of Engineering
+    </text>
+  </g>
+</svg>
