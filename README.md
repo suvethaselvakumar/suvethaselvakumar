@@ -2,8 +2,7 @@
 <div align="center">
   <img src="./hero-banner.svg" width="100%" alt="Suvetha S — B.Tech Artificial Intelligence and Data Science profile banner" />
   <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=21&duration=3600&pause=1200&color=E5E5E5&center=true&vCenter=true&width=600&lines=Software+Engineer;MERN+Stack+Developer;AI%2FML+Developer" alt="Animated role titles for Suvetha S: Software Engineer, MERN Stack Developer, AI/ML Developer" />
-  <br /><br />
+  
   <p align="center">
     <a href="mailto:suve2804@gmail.com">
       <img src="https://img.shields.io/badge/Mail-202020?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=0d0d0d" alt="Mail suve2804@gmail.com" />
@@ -63,7 +62,7 @@ I believe every project is an opportunity to learn something new, improve my ski
   <tr>
     <td width="100%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,50:d4d4d4,100:171717&height=2&section=header" width="100%" alt="Card accent bar" />
-      <h3>MERN Stack Developer Intern – Better Tomorrow</h3>
+      <h3>MERN Stack Developer Intern – Rampex</h3>
       <p>
         <img src="https://img.shields.io/badge/Duration-December%202025-404040?style=flat-square&labelColor=171717" alt="Internship Duration: December 2025" />
       </p>
